@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_layout_hero_sections",
+  "info": {
+    "displayName": "hero-section"
+  },
+  "options": {},
+  "attributes": {
+    "banner": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "heading": {
+      "type": "string"
+    },
+    "subHeading": {
+      "type": "text"
+    },
+    "cta": {
+      "type": "component",
+      "component": "components.link",
+      "repeatable": false,
+      "required": true
+    }
+  },
+  "config": {}
+}
